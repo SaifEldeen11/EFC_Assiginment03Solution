@@ -3,6 +3,8 @@
      //Department–Instructor → 1:N, Total (instructor), Partial (department)
      //Course–Instructor → M:N, Partial–Partial
      //Course–Topic → M-1, Total (course), Partial (topic) this doesn't make sens
+
+// This code was made by Eng Saif :)
 namespace EFC_Assiginment03
 {
     internal class Program
