@@ -1,7 +1,7 @@
 ﻿using CompleteTheDemo.DataSeeding;
 using EFC_Assiginment03.Models2;
 using Microsoft.EntityFrameworkCore;
-
+// This code was made by Eng Saif :)
 namespace CompleteTheDemo
 {
     internal class Program
