@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "EFC_Assiginment03": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
